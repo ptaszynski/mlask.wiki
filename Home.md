@@ -25,6 +25,7 @@ phrases: 虫唾が走る mushizu ga hashiru (to give one the creeps [from hate])
 As the collection of emotive expressions ML-Ask uses a database created on the basis of Akira Nakamura’s “Emotive Expression Dictionary”. The emotive expression database is a collection of over two thousand expressions describing emotional states. It also incorporates an emotion classification reflecting Japanese language and cluture. All expressions are classified as representing a specific emotion type, one or more if applicable. In particular, the ten emotion types are: 喜 ki/yorokobi (joy, delight), 怒 dō/ikari (anger), 哀 ai/aware (sorrow, sadness, gloom), 怖 fu/kowagari (fear), 恥 chi/haji (shame, shyness, bashfulness), 好 kō/suki (liking, fondness), 厭 en/iya (dislike, detestation), 昂 kō/takaburi (excitement), 安 an/yasuragi (relief), and 驚 kyō/odoroki (surprise, amazement). The distribution of separate expressions across all emotion classes is represented in the table below.
 
 ***
+
 Emotion class 	Nunber of expressions
 * dislike 	532
 * excitement 	269
@@ -36,8 +37,11 @@ Emotion class 	Nunber of expressions
 * surprise 	129
 * relief 	106
 * shame 	65
+
 ***
+
 Sum 	2100
+
 ***
 
 
