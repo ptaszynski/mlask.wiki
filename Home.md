@@ -15,16 +15,21 @@ ML-Ask is based on the idea of two-part classification of realizations of emotio
 1.     Emotive expressions are words or phrases that directly describe emotional states, but could be used to both express one’s emotions and describe the emotion without emotional engagement. 
 
 I collected and hand-crafted a database of 907 emotemes, which include such groups of emotemes as:
-interjections: すごい sugoi (great!)
-mimetic expressions (gitaigo in Japanese): わくわく wakuwaku (heart pounding)
-vulgar language: やがる -yagaru (syntactic morpheme used in verb vulgarization)
-emotive sentence markers: ‘!’, or ‘??’ (sentence markers indicating emotiveness)
+
+* interjections: すごい sugoi (great!)
+* mimetic expressions (gitaigo in Japanese): わくわく wakuwaku (heart pounding)
+* vulgar language: やがる -yagaru (syntactic morpheme used in verb vulgarization)
+* emotive sentence markers: ‘!’, or ‘??’ (sentence markers indicating emotiveness)
+
 A set of features similar to what I define as emotemes has been also applied in other research on discrimination between emotive (emotional/subjective) and non-emotive (neutral/objective) sentences (see for example Wiebe et al., 2005, Wilson & Wiebe, 2005, or Aman & Szpakowicz, 2007).
+
 Emotive expressions can be realized by various parts of speech and phrases, such as:
-nouns: 愛情　aijou (love),
-verbs: 悲しむ　kanashimu (to feel sad, to grieve)
-adjectives: 嬉しい　ureshii (happy)
-phrases: 虫唾が走る mushizu ga hashiru (to give one the creeps [from hate])
+
+* nouns: 愛情　aijou (love),
+* verbs: 悲しむ　kanashimu (to feel sad, to grieve)
+* adjectives: 嬉しい　ureshii (happy)
+* phrases: 虫唾が走る mushizu ga hashiru (to give one the creeps [from hate])
+
 As the collection of emotive expressions ML-Ask uses a database created on the basis of Akira Nakamura’s “Emotive Expression Dictionary”. The emotive expression database is a collection of over two thousand expressions describing emotional states. It also incorporates an emotion classification reflecting Japanese language and cluture. All expressions are classified as representing a specific emotion type, one or more if applicable. In particular, the ten emotion types are: 喜 ki/yorokobi (joy, delight), 怒 dō/ikari (anger), 哀 ai/aware (sorrow, sadness, gloom), 怖 fu/kowagari (fear), 恥 chi/haji (shame, shyness, bashfulness), 好 kō/suki (liking, fondness), 厭 en/iya (dislike, detestation), 昂 kō/takaburi (excitement), 安 an/yasuragi (relief), and 驚 kyō/odoroki (surprise, amazement). The distribution of separate expressions across all emotion classes is represented in the table below.
 
 ***
