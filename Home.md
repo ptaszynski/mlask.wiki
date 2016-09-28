@@ -69,7 +69,8 @@ Finally, ML-Ask implements Russell’s two dimensional model of affect. The mode
 2011.10.27 [ML-Ask 4.2.2.1.2a, codename: "simple"]
 *         Additional version with no emoteme processing.
 *         Created especially for processing of non-conversation-like contents, like blogs, fairytales, etc.
-*     2011.10.21 [ML-Ask 4.2, codename: "fast and furious"]
+
+2011.10.21 [ML-Ask 4.2, codename: "fast and furious"]
 *         Official release of ML-Ask 4.2.
 *         Added new algorithm for fast and precise emoticon detection,
 *         optimized all regex (simplified, compressed, added anchors, got rid of irrelevant grouping/brackets),
@@ -79,7 +80,8 @@ Finally, ML-Ask implements Russell’s two dimensional model of affect. The mode
 *         improved processing speed (up to 10 times comparing to 4.0),
 *         using much less memory.
 *         This version was used to annotate YACIS corpus.
-*     2011.09.27 [ML-Ask 4.0]
+
+2011.09.27 [ML-Ask 4.0]
 *         Official release of ML-Ask 4.0.
 *         Got rid of many lines of code,
 *         improved processing speed (3-6 times),
@@ -89,9 +91,12 @@ Finally, ML-Ask implements Russell’s two dimensional model of affect. The mode
 *         added improved CVS algorithm,
 *         added improved 2D-affect space mapping algorithm,
 *         added processing of both whole files and STDIN.
-*     around 2008 Nov [ML-Ask 3.0]
+
+around 2008 Nov [ML-Ask 3.0]
 *         First attempt to add Russell's 2D affect space (still very clumsy).
-*     around 2008 Sep [ML-Ask 2.0]
+
+around 2008 Sep [ML-Ask 2.0]
 *         First attempt to support ML-Ask with CVS. 
-*     around 2007 Sep [ML-Ask 1.0]
+
+around 2007 Sep [ML-Ask 1.0]
 *         First version of ML-Ask is created (keyword matching, no CVS, no 2D affect space).
