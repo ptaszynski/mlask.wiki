@@ -56,15 +56,17 @@ Finally, ML-Ask implements Russell’s two dimensional model of affect. The mode
 
 ## Development History
 
-*     2013.08.07 [ML-Ask 4.3.1]
-Fixed a small bug appearing in ML-Ask which caused crashing on startup due to utf libraries mismatching.
-*     2013.05.20 [ML-Ask 4.3, codename: "noregex"]
-* *  Added a few foreach loops, but got rid of most regex.
-Much faster than 4.2 (faster and more furious :-) ).
-Needs much less memory.
-Repaired a bug in 4.2 where if there was the same emotive expression in two emotion type databases the system extracted only one emotion type.
-Beginning with this version I develop ML-Ask and ML-Ask-simple simultaneously.
-*     2011.10.27 [ML-Ask 4.2.2.1.2a, codename: "simple"]
+2013.08.07 [ML-Ask 4.3.1]
+*     Fixed a small bug appearing in ML-Ask which caused crashing on startup due to utf libraries mismatching.
+
+2013.05.20 [ML-Ask 4.3, codename: "noregex"]
+*     Added a few foreach loops, but got rid of most regex.
+*     Much faster than 4.2 (faster and more furious :-) ).
+*     Needs much less memory.
+*     Repaired a bug in 4.2 where if there was the same emotive expression in two emotion type databases the system extracted only one emotion type.
+*     Beginning with this version I develop ML-Ask and ML-Ask-simple simultaneously.
+
+2011.10.27 [ML-Ask 4.2.2.1.2a, codename: "simple"]
 *         Additional version with no emoteme processing.
 *         Created especially for processing of non-conversation-like contents, like blogs, fairytales, etc.
 *     2011.10.21 [ML-Ask 4.2, codename: "fast and furious"]
