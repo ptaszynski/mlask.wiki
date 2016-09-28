@@ -5,8 +5,8 @@ This page contains information about ML-Ask. ML-Ask is a system for Affect Analy
 ## System Description
 
 ML-Ask, or eMotive eLement and Expression Analysis system is a keyword-based language-dependent system for automatic affect annotation on utterances in Japanese. It uses a two-step procedure:
-1.     1. Specifying whether a sentence is emotive, and
-1.     2. Recognizing particular emotion types in utterances described as emotive.
+1.     Specifying whether a sentence is emotive, and
+1.     Recognizing particular emotion types in utterances described as emotive.
 ML-Ask is based on the idea of two-part classification of realizations of emotions in language into:
 1.     1) Emotive elements or emotemes, which indicate that a sentence is emotive, but do not detail what specific emotions have been expressed. For example, interjections such as “whoa!” or “Oh!” indicate that the speaker (producer of the utterance) have conveyed some emotions. However, it is not possible, basing only on the analysis of those words, to estimate precisely what kind of emotion the speaker conveyed.
 1.     2) Emotive expressions are words or phrases that directly describe emotional states, but could be used to both express one’s emotions and describe the emotion without emotional engagement. 
