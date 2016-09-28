@@ -53,3 +53,43 @@ ML-Ask incorporates the negation type of CVS with 108 syntactic negation structu
 As for intensifiers, although ML-Ask does not include them as a separate database, most Japanese intensifiers are included in the emoteme database.
 
 Finally, ML-Ask implements Russell’s two dimensional model of affect. The model assumes that all emotions can be represented in two dimensions: the valence (positive/negative) and activation (activated/deactivated). An example of negative-activated emotion could be “anger”; a positive-deactivated emotion is, e.g., “relief”. The emotion classes annotated by the system are also generalized on this mode
+
+## Development History
+
+*     2013.08.07 [ML-Ask 4.3.1]
+**         Fixed a small bug appearing in ML-Ask which caused crashing on startup due to utf libraries mismatching.
+*     2013.05.20 [ML-Ask 4.3, codename: "noregex"]
+**         Added a few foreach loops, but got rid of most regex.
+**         Much faster than 4.2 (faster and more furious :-) ).
+*         Needs much less memory.
+*         Repaired a bug in 4.2 where if there was the same emotive expression in two emotion type databases the system extracted only one emotion type.
+*         Beggining with this version I develop ML-Ask and ML-Ask-simple simultanously.
+*     2011.10.27 [ML-Ask 4.2.2.1.2a, codename: "simple"]
+*         Additional version with no emoteme processing.
+*         Created especially for processing of non-conversation-like contents, like blogs, fairytales, etc.
+*     2011.10.21 [ML-Ask 4.2, codename: "fast and furious"]
+*         Official release of ML-Ask 4.2.
+*         Added new algorithm for fast and precise emoticon detection,
+*         optimized all regex (simplified, compressed, added anchors, got rid of irrelevant grouping/brackets),
+*         added regex precompilation,
+*         where possible got rid of regex at all in favor of simpler (faster) operations,
+*         got rid of several loops,
+*         improved processing speed (up to 10 times comparing to 4.0),
+*         using much less memory.
+*         This version was used to annotate YACIS corpus.
+*     2011.09.27 [ML-Ask 4.0]
+*         Official release of ML-Ask 4.0.
+*         Got rid of many lines of code,
+*         improved processing speed (3-6 times),
+*         added RE2 regex engine for faster regex matching,
+*         added additional interjection extraction with MeCab-perl-binding,
+*         added basic emoticon database from CAO to detect emoticons,
+*         added improved CVS algorithm,
+*         added improved 2D-affect space mapping algorithm,
+*         added processing of both whole files and STDIN.
+*     around 2008 Nov [ML-Ask 3.0]
+*         First attempt to add Russell's 2D affect space (still very clumsy).
+*     around 2008 Sep [ML-Ask 2.0]
+*         First attempt to support ML-Ask with CVS. 
+*     around 2007 Sep [ML-Ask 1.0]
+*         First version of ML-Ask is created (keyword matching, no CVS, no 2D affect space).
